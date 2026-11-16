@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Never commit books, models, audio or secrets
+/books/
+/models/
+/output/
+*.m4b
+*.wav
+*.mp3
+*.onnx
+*.pth
+*.safetensors
+.env
+*.env
+secrets/
