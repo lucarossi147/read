@@ -42,7 +42,8 @@ All four checks must pass before every commit; CI runs the same.
 - KISS: no abstraction without a second caller. Prefer a function to a class.
 - Idiomatic Python errors: raise exceptions at the edges (e.g. `EpubError` for a
   malformed file); no Result/Either monads.
-- No `Any`, no `# type: ignore` without a comment explaining why.
+- No `Any`, no `# type: ignore` without a comment explaining why. Untyped
+  third-party packages get a minimal stub in `typings/` (e.g. `num2words`).
 
 ## Tests
 
