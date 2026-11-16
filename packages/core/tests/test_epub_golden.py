@@ -1,3 +1,5 @@
+import io
+import zipfile
 from pathlib import Path
 
 import pytest
@@ -19,5 +21,11 @@ def test_fixtures_are_up_to_date() -> None:
     from epub_builder import build_epub  # noqa: PLC0415
     from fixtures.build_fixtures import FIXTURES as SPECS  # noqa: PLC0415
 
+    def contents(data: bytes) -> dict[str, bytes]:
+        # Compare members, not zip bytes: deflate output depends on the zlib version.
+        with zipfile.ZipFile(io.BytesIO(data)) as archive:
+            return {name: archive.read(name) for name in archive.namelist()}
+
     for name, spec in SPECS.items():
-        assert (FIXTURES / name).read_bytes() == build_epub(spec), f"rebuild {name}"
+        expected = contents(build_epub(spec))
+        assert contents((FIXTURES / name).read_bytes()) == expected, f"rebuild {name}"
