@@ -38,6 +38,8 @@ extend-exclude = ["packages/*/tests/fixtures/*.epub"]
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF", "PTH", "PL", "N", "C4", "PT", "RET"]
 ignore = ["PLR2004", "PLR0913"]
+# Typographic punctuation is legitimate in book text.
+allowed-confusables = ["’", "‘", "“", "”", "—", "–"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["read_core", "read_worker", "read_dispatcher"]
@@ -51,9 +53,13 @@ pythonVersion = "3.12"
 include = ["packages"]
 venvPath = "."
 venv = ".venv"
+executionEnvironments = [
+    { root = "packages/core/tests", extraPaths = ["packages/core/tests"] },
+]
 
 [tool.pytest.ini_options]
 testpaths = ["packages"]
+pythonpath = ["packages/core/tests"]
 addopts = [
     "--import-mode=importlib",
     "--cov",
