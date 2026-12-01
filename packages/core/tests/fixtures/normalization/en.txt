@@ -1,0 +1,18 @@
+# One case per line. Lines starting with "#" are comments. "H:" marks a heading.
+H: CHAPTER I. Down the Rabbit-Hole
+H: Chapter XII
+H: Part 3
+H: IV: The End
+H: Introduction
+H: CIVIL WAR
+Mr. and Mrs. Smith met Dr. Watson and Prof. Moriarty on St. James Street.
+Fruit, nuts, etc. are fine; bring apples, pears, etc.
+Bring apples, pears, etc. Then come home.
+Some fruit, e.g. apples, i.e. the red ones, vs. pears.
+See No. 7 on p. 12 and pp. 30-31, vol. 2, ch. 4.
+I said no. 3 times.
+In 1865 there were 1,250 men, 3.5% of the 12,000 in the 1500s and 1960s.
+It was the 21st of May, 2024, the 2nd day at 30°C.
+It cost $1,250, £5, $1 or 3 €.
+John Smith Jr. Then he left.
+The MP3 and the 3D model stay as they are.

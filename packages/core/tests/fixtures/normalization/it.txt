@@ -1,0 +1,18 @@
+# One case per line. Lines starting with "#" are comments. "H:" marks a heading.
+H: Capitolo XII
+H: CAPITOLO I.
+H: Parte II. Il ritorno
+H: Scena IV
+H: Libro 3
+H: XIV.
+H: Introduzione
+H: Mix
+Il sig. Rossi e la sig.ra Bianchi incontrarono il dott. Verdi e la prof.ssa Neri.
+Comprarono mele, pere, fichi ecc. Poi tornarono a casa.
+Mele, pere ecc., tutto in un cesto.
+I sigg. Conti, cfr. pag. 12 e pagg. 30-31; vedi anche cap. 4, vol. 2, n. 7.
+Nel 1848 c'erano 1.250 soldati, il 3,5% del totale.
+Il 1° maggio e la 1ª volta, al 2° piano.
+Fuori c'erano 30 °C e il pane costava 1 € o € 3,50, cioè 0,05 dollari in meno.
+Un milione: 1.000.000; un numero con zeri: 3,05.
+Il gruppo MP3 e la sala 3D restano invariati.

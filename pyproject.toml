@@ -1,0 +1,77 @@
+[project]
+name = "read"
+version = "0.1.0"
+description = "Self-hosted pipeline that turns DRM-free books into audiobooks with local TTS"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+read-core = { workspace = true }
+read-worker = { workspace = true }
+read-dispatcher = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "read-core",
+    "read-worker",
+    "read-dispatcher",
+    "pyright>=1.1.400",
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.11",
+    "types-lxml>=2025.3.30",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["typings"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "RUF", "PTH", "PL", "N", "C4", "PT", "RET"]
+ignore = ["PLR2004", "PLR0913"]
+# Typographic punctuation is legitimate in book text.
+allowed-confusables = ["’", "‘", "“", "”", "—", "–"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["read_core", "read_worker", "read_dispatcher"]
+
+[tool.ruff.lint.per-file-ignores]
+"packages/*/tests/**" = ["PLR0915"]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+pythonVersion = "3.12"
+include = ["packages"]
+venvPath = "."
+venv = ".venv"
+executionEnvironments = [
+    { root = "packages/core/tests", extraPaths = ["packages/core/tests"] },
+]
+
+[tool.pytest.ini_options]
+testpaths = ["packages"]
+pythonpath = ["packages/core/tests"]
+addopts = [
+    "--import-mode=importlib",
+    "--cov",
+    "--cov-report=term-missing",
+    "--strict-markers",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["packages/core/src", "packages/worker/src", "packages/dispatcher/src"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
+skip_covered = true

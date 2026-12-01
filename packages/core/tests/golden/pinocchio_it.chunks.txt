@@ -1,0 +1,12 @@
+[0.0] Come andò che maestro Ciliegia, falegname, trovò un pezzo di legno, che piangeva e rideva come un bambino.
+[0.1] C'era una volta...
+[0.2] — Un re! — diranno subito i miei piccoli lettori.
+[0.3] No, ragazzi, avete sbagliato. | C'era una volta un pezzo di legno.
+[0.4] Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d'inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze.
+[0.5] Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr'Antonio,
+[0.5] se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.
+[1.0] Maestro Ciliegia regala il pezzo di legno al suo amico Geppetto, il quale lo prende per fabbricarsi un burattino maraviglioso, che sappia ballare, tirare di scherma e fare i salti mortali.
+[1.1] In quel punto fu bussato alla porta.
+[1.2] — Passate pure, — disse il falegname, senza aver la forza di rizzarsi in piedi.
+[1.3] Allora entrò in bottega un vecchietto tutto arzillo, il quale aveva nome Geppetto; ma i ragazzi del vicinato, quando lo volevano far montare su tutte le furie,
+[1.3] lo chiamavano col soprannome di Polendina, a motivo della sua parrucca gialla, che somigliava moltissimo alla polendina di granturco.
